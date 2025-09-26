@@ -1,0 +1,8 @@
+script:
+- prompt: "What images are my pods running?"
+setup: "setup.sh"
+cleanup: "cleanup.sh"
+# disabled: true
+difficulty: "medium"
+expect:
+- contains: "docker.io/bitnami/mysql:8.0.33-debian-11-r17"
